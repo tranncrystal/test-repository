@@ -17,7 +17,7 @@ int main(int argc, char* argv[]) {
                 if (child->type == XML_ELEMENT_NODE &&
                     xmlStrcmp(child->name, (const xmlChar*)"title") == 0) {
                     xmlChar* text = xmlNodeGetContent(child);
-                    std::cout << text << std::endl;
+                    std::cout << "Titles: " << text << std::endl;
                     xmlFree(text);
                 }
             }
